@@ -2,7 +2,7 @@
 
 **Transforming Mini Ideas into Mega Innovation**
 
-MiniAI Labs is a founder-led AI engineering studio in Bengaluru, India. We build AI for new businesses, startups and growing teams in India, the US, the UK and the UAE, working remotely.
+MiniAI Labs is an AI engineering studio in Bengaluru, India, led by its two founders with a team of 11 to 20 people. We build AI for startups, new businesses and growing teams in India, the US, the UK and the UAE, working remotely, and we are available 24/7.
 
 ### What we build
 
