@@ -245,12 +245,12 @@ function tile(x, y, w, h, title, sub, i, n, T) {
     <path d="M${x + w} ${y} l${d} ${d} v${h} l-${d} -${d} z" fill="#0d3b66" fill-opacity=".9"/>
     <path d="M${x} ${y + h} l${d} ${d} h${w} l-${d} -${d} z" fill="#0b2f52" fill-opacity=".9"/>
     <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#0f1720" stroke="${BLUE}" stroke-width="1.5" stroke-opacity=".35">${hl}</rect>
-    <text x="${x + w / 2}" y="${y + 34}" text-anchor="middle" font-family="${SANS}" font-size="17" font-weight="700" fill="#ffffff">${esc(title)}</text>
-    ${lines.map((l, k) => `<text x="${x + w / 2}" y="${y + 58 + k * 19}" text-anchor="middle" font-family="${SANS}" font-size="13.5" fill="#a3a3a3">${esc(l)}</text>`).join('')}
+    <text x="${x + w / 2}" y="${y + 34}" text-anchor="middle" font-family="${SANS}" font-size="20" font-weight="700" fill="#ffffff">${esc(title)}</text>
+    ${lines.map((l, k) => `<text x="${x + w / 2}" y="${y + 62 + k * 21}" text-anchor="middle" font-family="${SANS}" font-size="16" fill="#a3a3a3">${esc(l)}</text>`).join('')}
   </g>`
 }
 
-function flow({ W, H, steps, label, heading, tileW = 210, tileH = 100, y = 70, extra = '' }) {
+function flow({ W, H, steps, label, heading, tileW = 216, tileH = 110, y = 70, extra = '' }) {
   const n = steps.length
   const gap = (W - 80 - n * tileW) / (n - 1)
   const T = n * 1.6
@@ -277,7 +277,7 @@ ${links}${tiles}${extra}
 }
 function orgFlow() {
   return flow({
-    W: 1280, H: 210, heading: '// how a project runs',
+    W: 1280, H: 214, heading: '// how a project runs',
     label: 'How a project runs at MiniAI Labs: a free 30-minute call, a written proposal with a fixed price, the build on accounts in your name, a working version to try before the final payment, then launch with a 14-day money-back guarantee on our fees.',
     steps: [
       ['Free 30-minute call', ['We learn your goal', 'and your tools']],
@@ -290,25 +290,25 @@ function orgFlow() {
 }
 
 function meFlow() {
-  const W = 1280, H = 330
+  const W = 1280, H = 344
   const tileW = 230, y = 70
   // satellites under the "AI agent" tile (index 2)
   const n = 4
   const gap = (W - 80 - n * tileW) / (n - 1)
   const agentX = 40 + 2 * (tileW + gap)
   const sats = [['Knowledge', 'pgvector RAG'], ['Tools', 'Functions, MCP'], ['Memory', 'Redis sessions'], ['Evaluate and ship', 'RAGAS, tracing, CI/CD, AWS']]
-  const sw = 230, sh = 56, sy = 230
+  const sw = 236, sh = 60, sy = 244
   const sgap = (W - 80 - sats.length * sw) / (sats.length - 1)
   let extra = ''
   sats.forEach((s, i) => {
     const sx = 40 + i * (sw + sgap)
-    const fromX = agentX + tileW / 2, fromY = y + 100 + 10
+    const fromX = agentX + tileW / 2, fromY = y + 110 + 10
     const toX = sx + sw / 2, toY = sy
     extra += `<path d="M${fromX} ${fromY} C ${fromX} ${fromY + 40}, ${toX} ${toY - 50}, ${toX} ${toY}" fill="none" stroke="${BLUE}" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="8;0" dur=".7s" repeatCount="indefinite"/></path>
     <circle r="3.5" fill="${BLUE2}" filter="url(#glow)"><animateMotion dur="2.4s" begin="-${r3(i * 0.6)}s" repeatCount="indefinite" path="M${fromX} ${fromY} C ${fromX} ${fromY + 40}, ${toX} ${toY - 50}, ${toX} ${toY}"/></circle>
     <rect x="${sx}" y="${sy}" width="${sw}" height="${sh}" rx="28" fill="#0f1720" stroke="${BLUE}" stroke-opacity=".45"/>
-    <text x="${sx + sw / 2}" y="${sy + 24}" text-anchor="middle" font-family="${SANS}" font-size="15" font-weight="700" fill="#ffffff">${esc(s[0])}</text>
-    <text x="${sx + sw / 2}" y="${sy + 43}" text-anchor="middle" font-family="${SANS}" font-size="12.5" fill="#a3a3a3">${esc(s[1])}</text>`
+    <text x="${sx + sw / 2}" y="${sy + 26}" text-anchor="middle" font-family="${SANS}" font-size="17" font-weight="700" fill="#ffffff">${esc(s[0])}</text>
+    <text x="${sx + sw / 2}" y="${sy + 47}" text-anchor="middle" font-family="${SANS}" font-size="14.5" fill="#a3a3a3">${esc(s[1])}</text>`
   })
   return flow({
     W, H, tileW, y, heading: '// how my agents are wired', extra,
