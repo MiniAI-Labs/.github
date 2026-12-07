@@ -1,8 +1,18 @@
-## MiniAI Labs
+<a href="https://miniailabs.in/">
+  <img src="https://raw.githubusercontent.com/MiniAI-Labs/.github/main/profile/assets/hero.svg" width="100%" alt="MiniAI Labs: AI chatbots, voice agents, AI agents and automation for startups and new businesses. Transforming Mini Ideas into Mega Innovation.">
+</a>
 
-**Transforming Mini Ideas into Mega Innovation**
+<p align="center">
+  <a href="https://miniailabs.in/"><img src="https://img.shields.io/badge/Website-miniailabs.in-1798F9?style=for-the-badge&labelColor=0a0a0a" alt="Website: miniailabs.in"></a>
+  <a href="https://miniailabs.in/book/"><img src="https://img.shields.io/badge/Book-a%20free%2030--minute%20call-1798F9?style=for-the-badge&labelColor=0a0a0a" alt="Book a free 30-minute call"></a>
+  <a href="https://www.linkedin.com/company/miniailabsofficial"><img src="https://img.shields.io/badge/LinkedIn-MiniAI%20Labs-1798F9?style=for-the-badge&labelColor=0a0a0a" alt="LinkedIn: MiniAI Labs"></a>
+  <a href="https://x.com/miniailabs"><img src="https://img.shields.io/badge/X-%40miniailabs-1798F9?style=for-the-badge&labelColor=0a0a0a" alt="X: @miniailabs"></a>
+  <a href="https://www.youtube.com/@MiniAILabs"><img src="https://img.shields.io/badge/YouTube-%40MiniAILabs-1798F9?style=for-the-badge&labelColor=0a0a0a" alt="YouTube: @MiniAILabs"></a>
+</p>
 
 MiniAI Labs is an AI engineering studio in Bengaluru, India, led by its two founders with a team of 11 to 20 people. We build AI for startups, new businesses and growing teams in India, the US, the UK and the UAE, working remotely, and we are available 24/7.
+
+<img src="https://raw.githubusercontent.com/MiniAI-Labs/.github/main/profile/assets/divider.svg" width="100%" alt="">
 
 ### What we build
 
@@ -17,6 +27,8 @@ MiniAI Labs is an AI engineering studio in Bengaluru, India, led by its two foun
 
 ### How we work with new businesses
 
+<img src="https://raw.githubusercontent.com/MiniAI-Labs/.github/main/profile/assets/process.svg" width="100%" alt="How a project runs: a free 30-minute call, a written proposal with a fixed price, the build on accounts in your name, a working version to try before the final payment, then launch with a 14-day money-back guarantee on our fees.">
+
 - A free 30-minute call, then a written proposal with a fixed price. No hourly billing.
 - Starter builds start at $497 one-time; the Growth plan is $997/month with no long-term lock-in. [See pricing](https://miniailabs.in/pricing/).
 - You see a working version before the final payment, and a 14-day money-back guarantee covers our fees.
@@ -29,3 +41,7 @@ MiniAI Labs is an AI engineering studio in Bengaluru, India, led by its two foun
 - WhatsApp: [+91 88256 88939](https://wa.me/918825688939)
 - Website: https://miniailabs.in/
 - LinkedIn: https://www.linkedin.com/company/miniailabsofficial
+
+<img src="https://raw.githubusercontent.com/MiniAI-Labs/.github/main/profile/assets/divider.svg" width="100%" alt="">
+
+<p align="center"><sub>MiniAI Labs · Transforming Mini Ideas into Mega Innovation</sub></p>

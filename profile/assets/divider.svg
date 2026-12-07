@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 40" width="1280" height="40" role="img" aria-label="divider"><title>divider</title>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1798F9" stop-opacity="0"/><stop offset=".5" stop-color="#5BB8FF"/><stop offset="1" stop-color="#1798F9" stop-opacity="0"/></linearGradient></defs>
+<line x1="0" y1="20" x2="1280" y2="20" stroke="#1798F9" stroke-opacity=".18"/>
+<rect x="-400" y="19" width="400" height="2" fill="url(#g)"><animate attributeName="x" values="-400;1280" dur="4s" repeatCount="indefinite"/></rect>
+</svg>
